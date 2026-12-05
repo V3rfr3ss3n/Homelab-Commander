@@ -12,7 +12,7 @@ classifiers = [
   "Programming Language :: Python :: 3.14",
 ]
 dependencies = [
-  "ansible-core==2.22.0",
+  "ansible-core==2.22.1",
   "fastapi==0.162.4",
   "uvicorn==0.52.4",
 ]
